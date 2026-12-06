@@ -37,7 +37,7 @@ Add the package path to `Packages/manifest.json`:
 ```json
 {
   "dependencies": {
-    "com.haruchanz64.balance": "file:../Plugins/unity-balance-simulator"
+    "com.haruchanz64.balance-simulator": "file:../Plugins/unity-balance-simulator"
   }
 }
 ```

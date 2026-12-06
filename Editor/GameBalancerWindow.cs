@@ -249,7 +249,7 @@ namespace Balance.Editor
         /// </summary>
         private static void AttachStyleSheet(VisualElement target)
         {
-            const string packagePath = "Packages/com.haruchanz64.balance/Editor/UI/GameBalancerStyles.uss";
+            const string packagePath = "Packages/com.haruchanz64.balance-simulator/Editor/UI/GameBalancerStyles.uss";
             var sheet = AssetDatabase.LoadAssetAtPath<StyleSheet>(packagePath);
             if (sheet == null)
             {

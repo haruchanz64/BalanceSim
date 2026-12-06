@@ -1,5 +1,5 @@
 {
-  "name": "com.haruchanz64.balance",
+  "name": "com.haruchanz64.balance-simulator",
   "version": "1.0.1",
   "displayName": "Balance",
   "description": "Unity runtime simulation library and UI Toolkit editor for progression curves, Monte Carlo loot/pity odds, combat TTK matrices, and resource economy modeling.",
