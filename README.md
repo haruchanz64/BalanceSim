@@ -1,4 +1,4 @@
-# Balance
+# unity-balance-simulator
 
 Unity runtime simulation library and UI Toolkit Editor workbench for progression curves, loot and pity Monte Carlo odds, combat Time-to-Kill (TTK) matchup matrices, and multi-day resource economy modeling.
 
