@@ -6,24 +6,24 @@
   "unity": "6000.0",
   "license": "MIT",
   "keywords": [
-    "game-design",
-    "balancing",
-    "monte-carlo",
-    "progression",
-    "loot-table",
-    "economy",
-    "ui-toolkit",
-    "unity-tool"
-  ],
+          "game-design",
+          "balancing",
+          "monte-carlo",
+          "progression",
+          "loot-table",
+          "economy",
+          "ui-toolkit",
+          "unity-tool"
+        ],
   "author": {
-    "name": "haruchanz64",
-    "url": "https://haruchanz64.github.io"
-  },
+         "name": "haruchanz64",
+         "url": "https://haruchanz64.github.io"
+       },
   "samples": [
-    {
-      "displayName": "Balance",
-      "description": "Unity runtime simulation library and UI Toolkit editor for progression curves, Monte Carlo loot/pity odds, combat TTK matrices, and resource economy modeling.",
-      "path": "Samples~/RpgBalanceDemo"
-    }
-  ]
+          {
+            "displayName": "RPG Balance Demo",
+            "description": "Custom IGameBalancerModule example computing effective DPS in the Balance workbench.",
+            "path": "Samples~/RpgBalanceDemo"
+          }
+        ]
 }
