@@ -27,7 +27,7 @@ All simulation engines live in `Balance.Runtime` with zero external dependencies
 3. Enter:
 
 ```text
-https://github.com/haruchanz64/Balance.git
+https://github.com/haruchanz64/unity-balance-simulator.git
 ```
 
 ### Local package
@@ -37,7 +37,7 @@ Add the package path to `Packages/manifest.json`:
 ```json
 {
   "dependencies": {
-    "com.haruchanz64.balance": "file:../Plugins/Balance"
+    "com.haruchanz64.balance": "file:../Plugins/unity-balance-simulator"
   }
 }
 ```
