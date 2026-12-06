@@ -44,7 +44,7 @@ Add the package path to `Packages/manifest.json`:
 
 ## Quick start
 
-1. Open **Tools > Balance > Balance Workbench**.
+1. Open **Tools > Balance Simulator > Balance Workbench**.
 2. Click any of the four built-in modules in the sidebar (**Curves & Formulas**, **Loot & Pity Odds**, **Combat Matrix**, or **Economy Flow**). Each module runs with built-in demo data when no assets are assigned.
 3. To persist project data, create assets from **Assets > Create > Balance**:
    - `Progression Curve` (`ProgressionCurveAsset`)
