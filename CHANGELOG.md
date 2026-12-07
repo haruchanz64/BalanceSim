@@ -1,11 +1,11 @@
 # Changelog
 
-## [1.0.1] - 2026-11-20
+## [1.0.1] - 2026-05-14
 ### Documentation
 - Upgraded `README.md` into a full developer guide covering architecture, math expression variables, loot pity and PRD behavior, combat and economy simulation rules, verified C# code examples, extension contracts, samples, tests, and troubleshooting.
 - Added XML doc comments across all public types, methods, constructors, properties, key struct fields, and non-trivial internal/private helpers in `Runtime/`, `Editor/`, and `Samples~/`.
 
-## [1.0.0] - 2026-03-07
+## [1.0.0] - 2026-03-22
 ### Added
 - Recursive-descent `MathExpressionEvaluator` supporting arithmetic operators, exponentiation, named variables, and common math functions.
 - Progression curve engine (`ProgressionCurveAsset`, `IProgressionCurve`, `CurveComparison`) with eight curve modes and lookup table baking.
