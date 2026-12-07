@@ -1,4 +1,4 @@
-# BalanceSim
+# BalanceSimulator
 
 Unity runtime simulation library and UI Toolkit Editor workbench for progression curves, loot and pity Monte Carlo odds, combat Time-to-Kill (TTK) matchup matrices, and multi-day resource economy modeling.
 
@@ -27,7 +27,7 @@ All simulation engines live in `Balance.Runtime` with zero external dependencies
 3. Enter:
 
 ```text
-https://github.com/haruchanz64/BalanceSim.git
+https://github.com/haruchanz64/BalanceSimulator.git
 ```
 
 ### Local package
@@ -37,7 +37,7 @@ Add the package path to `Packages/manifest.json`:
 ```json
 {
   "dependencies": {
-    "com.haruchanz64.balance-sim": "file:../Plugins/BalanceSim"
+    "com.haruchanz64.balance-simulator": "file:../Plugins/BalanceSimulator"
   }
 }
 ```

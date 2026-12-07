@@ -1,7 +1,7 @@
 {
-  "name": "com.haruchanz64.balance-sim",
+  "name": "com.haruchanz64.balance-simulator",
   "version": "1.0.1",
-  "displayName": "BalanceSim",
+  "displayName": "BalanceSimulator",
   "description": "Unity runtime simulation library and UI Toolkit editor for progression curves, Monte Carlo loot/pity odds, combat TTK matrices, and resource economy modeling.",
   "unity": "6000.0",
   "license": "MIT",
