@@ -1,4 +1,4 @@
-# GameBalanceSimulator
+# EconomyAndBalanceSimulator
 
 Unity runtime simulation library and UI Toolkit Editor workbench for progression curves, loot and pity Monte Carlo odds, combat Time-to-Kill (TTK) matchup matrices, and multi-day resource economy modeling.
 
@@ -27,7 +27,7 @@ All simulation engines live in `Balance.Runtime` with zero external dependencies
 3. Enter:
 
 ```text
-https://github.com/haruchanz64/GameBalanceSimulator.git
+https://github.com/haruchanz64/EconomyAndBalanceSimulator.git
 ```
 
 ### Local package
@@ -37,14 +37,14 @@ Add the package path to `Packages/manifest.json`:
 ```json
 {
   "dependencies": {
-    "com.haruchanz64.game-balance-simulator": "file:../Plugins/GameBalanceSimulator"
+    "com.haruchanz64.economy-and-balance-simulator": "file:../Plugins/EconomyAndBalanceSimulator"
   }
 }
 ```
 
 ## Quick start
 
-1. Open **Tools > Balance Simulator > Balance Workbench**.
+1. Open **Tools > Economy and Balance Simulator > Balance Workbench**.
 2. Click any of the four built-in modules in the sidebar (**Curves & Formulas**, **Loot & Pity Odds**, **Combat Matrix**, or **Economy Flow**). Each module runs with built-in demo data when no assets are assigned.
 3. To persist project data, create assets from **Assets > Create > Balance**:
    - `Progression Curve` (`ProgressionCurveAsset`)

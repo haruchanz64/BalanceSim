@@ -11,8 +11,8 @@ namespace Balance.Editor
     [InitializeOnLoad]
     public sealed class QuickStartGuideWindow : EditorWindow
     {
-        private const string PackageId = "com.haruchanz64.balance-simulator";
-        private const string PrimaryMenuPath = "Tools/Balance Simulator/Balance Workbench";
+        private const string PackageId = "com.haruchanz64.economy-and-balance-simulator";
+        private const string PrimaryMenuPath = "Tools/Economy and Balance Simulator/Balance Workbench";
         private static string ShownPrefKey => $"HaruChanZ64.QuickStartShown.{PackageId}.{Application.dataPath.GetHashCode()}";
 
         static QuickStartGuideWindow()
@@ -35,10 +35,9 @@ namespace Balance.Editor
             }
         }
 
-        [MenuItem("Tools/Balance Simulator/Quick Start Guide", false, 137)]
         public static void OpenWindow()
         {
-            var window = GetWindow<QuickStartGuideWindow>(true, "Balance Simulator — Quick Start");
+            var window = GetWindow<QuickStartGuideWindow>(true, "Economy and Balance Simulator — Quick Start");
             window.minSize = new Vector2(460f, 340f);
             window.maxSize = new Vector2(640f, 520f);
             window.Show();
@@ -52,7 +51,7 @@ namespace Balance.Editor
             root.style.paddingLeft = 16;
             root.style.paddingRight = 16;
 
-            var title = new Label("Balance Simulator — Quick Start Guide");
+            var title = new Label("Economy and Balance Simulator — Quick Start Guide");
             title.style.fontSize = 16;
             title.style.unityFontStyleAndWeight = FontStyle.Bold;
             title.style.marginBottom = 4;
@@ -67,7 +66,7 @@ namespace Balance.Editor
             var scroll = new ScrollView { style = { flexGrow = 1 } };
             string[] steps =
             {
-                "1. Open Tools > Balance Simulator > Balance Workbench.",
+                "1. Open Tools > Economy and Balance Simulator > Balance Workbench.",
                 "2. Define progression curves, combat stats, or loot tables in ScriptableObject configs.",
                 "3. Run Monte Carlo simulations and inspect TTK matrices or economy projections directly in the Workbench.",
                 "4. Reference the runtime simulation library from gameplay code or unit tests."

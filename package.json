@@ -1,7 +1,7 @@
 {
-  "name": "com.haruchanz64.game-balance-simulator",
+  "name": "com.haruchanz64.economy-and-balance-simulator",
   "version": "1.0.1",
-  "displayName": "GameBalanceSimulator",
+  "displayName": "EconomyAndBalanceSimulator",
   "description": "Unity runtime simulation library and UI Toolkit editor for progression curves, Monte Carlo loot/pity odds, combat TTK matrices, and resource economy modeling.",
   "unity": "6000.0",
   "license": "MIT",

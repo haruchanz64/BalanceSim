@@ -27,7 +27,7 @@ namespace Balance.Editor
         /// <summary>
         /// Opens or focuses the Balance Workbench window from the Unity menu bar.
         /// </summary>
-        [MenuItem("Tools/Balance Simulator/Balance Workbench", false, 136)]
+        [MenuItem("Tools/Economy and Balance Simulator/Balance Workbench", false, 136)]
         public static void ShowWindow()
         {
             var window = GetWindow<GameBalancerWindow>("GameBalancer");
